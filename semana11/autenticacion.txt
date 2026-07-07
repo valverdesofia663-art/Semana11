@@ -1,0 +1,6 @@
+El login es el proceso mediante el cual un usuario ingresa a una aplicación usando su usuario y contraseña para acceder a su cuenta.
+Al iniciar sesión, el sistema verifica que la información sea correcta.
+Algunas rutas deben estar protegidas para que solo las personas autorizadas puedan acceder a ellas.
+Esto ayuda a evitar que usuarios no autorizados vean o modifiquen información importante.
+No se deben exponer datos como contraseñas, documentos de identidad, información personal o datos bancarios.
+Proteger esta información mejora la seguridad y la privacidad de los usuarios.

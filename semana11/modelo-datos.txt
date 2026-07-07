@@ -1,0 +1,23 @@
+Entidad 1: Causa
+
+Campos principales:
+- ID
+- Título
+- Descripción
+- Fecha de creación
+- Estado
+
+Propósito de la información:
+Guardar los datos de cada problema o necesidad reportada por la comunidad para hacer seguimiento.
+
+Entidad 2: Apoyo
+
+Campos principales:
+- ID
+- Nombre del colaborador
+- Tipo de apoyo
+- Fecha del apoyo
+- ID de la causa
+
+Propósito de la información:
+Registrar las personas o entidades que brindan apoyo a una causa y llevar un control de las ayudas recibidas.
